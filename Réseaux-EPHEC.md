@@ -1,1 +1,1 @@
-Welcome to the R-seaux wiki!
+Welcome to the Réseaux wiki!
