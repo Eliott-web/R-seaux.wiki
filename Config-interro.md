@@ -77,7 +77,7 @@ interface vlan 20
   standby 20 preempt
   standby 20 track g0/1 (interface connecter directement du SwL3_2 au router)
   ip helper-address 192.168.1.1
-
+```
 
 
 ## SwL2 : 
