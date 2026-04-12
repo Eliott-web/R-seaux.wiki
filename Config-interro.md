@@ -81,3 +81,30 @@ interface vlan 20
 
 
 ## SwL2 : 
+```console
+enable
+conf t
+  hostname SWL2
+
+  vlan 10
+      name Pc1
+
+  vlan 20
+      name Pc2
+
+  interface fa0/1
+      switchport mode access
+      switchport access vlan 10
+      spanning-tree portfast
+
+  interface fa0/2
+      switchport mode access
+      switchport access vlan 20
+      spanning-tree portfast
+
+  interface fa0/3
+      switchport mode trunk
+
+  interface fa0/4
+      switchport mode trunk
+```
