@@ -19,7 +19,7 @@
 	RT-01(config)# ip access-list standard nat_acl
 	RT-01(config-std-nacl)# permit 10.1.0.0 0.0.255.255
 	RT-01(config-std-nacl)# exit
-	RT-01(config)# ip nat source list nat_acl interface g0/1 overload
+	RT-01(config)# ip nat inside source list nat_acl interface g0/1 overload
 	RT-01(config)# router ospf 1
 	RT-01(config-router)# network 10.1.0.248 0.0.0.7 area 0
 	RT-01(config-router)# default-information originate
