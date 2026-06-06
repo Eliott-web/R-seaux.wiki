@@ -121,6 +121,7 @@ TEST DE CONNECTION :
 	CSW-02(config)# vtp password cisco
 	CSW-02(config)# vtp mode client
 	CSW-02(config)# int g1/0/24
+	CSW-02(config-if)# no switchport
 	CSW-02(config-if)# ip add 10.1.0.252 255.255.255.248
 	CSW-02(config-if)# no shutdown
 	CSW-02(config-if)# ip routing
