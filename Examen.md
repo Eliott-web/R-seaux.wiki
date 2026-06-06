@@ -88,7 +88,7 @@ TEST DE CONNECTION :
 	CSW-01(config-if)# ip helper-address 10.1.20.11
 	CSW-01(config-if)# standby version 2
 	CSW-01(config-if)# standby 20 ip 10.1.20.254
-	CSW-01(config-if)# standby 20 priority
+	CSW-01(config-if)# standby 20 priority 105
 	CSW-01(config-if)# standby 20 preempt
 	CSW-01(config-if)# standby 20 track g1/0/24
 	CSW-01(config-if)# exit
