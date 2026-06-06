@@ -16,7 +16,7 @@
 	RT-01(config-if)# ip nat inside
 	RT-01(config-if)# no shutdown
 	RT-01(config-if)# exit
-	RT-01(config)# access-list standard nat_acl
+	RT-01(config)# ip access-list standard nat_acl
 	RT-01(config-std-nacl)# permit 10.1.0.0 0.0.255.255
 	RT-01(config-std-nacl)# exit
 	RT-01(config)# ip nat source list nat_acl interface g0/1 overload
