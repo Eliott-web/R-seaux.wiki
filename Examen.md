@@ -26,8 +26,8 @@
 	RT-01(config-router)# exit
 ```
 
-	TEST DE CONNECTION :
-		voir capture1
+TEST DE CONNECTION :  
+<img width="655" height="423" alt="capture1" src="https://github.com/user-attachments/assets/a89b58d9-97f8-4d69-9266-9c3eefe16965" />
 
 ## CSW-01 :
 ```js
