@@ -7,5 +7,5 @@
 * Interro :  
 [config interro](https://github.com/Eliott-web/R-seaux/wiki/Config-interro)
 
-* Examen :
-[config examen](url)
+* Examen :  
+[config examen](https://github.com/Eliott-web/R-seaux/wiki/Examen)
