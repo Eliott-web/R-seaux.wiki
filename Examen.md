@@ -147,7 +147,7 @@ TEST DE CONNECTION :
 	CSW-02(config-router)# network 10.1.0.0 0.0.255.255 area 0
 	CSW-02(config-router)# exit
 	CSW-02(config)# int vlan 10
-	CSW-02(config-if)# ip add 10.1.10.152 255.255.255.0
+	CSW-02(config-if)# ip add 10.1.10.252 255.255.255.0
 	CSW-02(config-if)# ip helper-address 10.1.20.11
 	CSW-02(config-if)# standby version 2
 	CSW-02(config-if)# standby 10 ip 10.1.10.254
@@ -168,6 +168,15 @@ TEST DE CONNECTION :
 	CSW-02(config-if)# standby 30 priority 105
 	CSW-02(config-if)# standby 30 preempt
 	CSW-02(config-if)# standby 30 track g1/0/24
+	CSW-02(config-if)# exit
+	CSW-02(config)# int vlan 40
+	CSW-02(config-if)# ip add 10.1.40.252 255.255.255.0
+	CSW-02(config-if)# ip helper-address 10.1.20.11
+	CSW-02(config-if)# standby version 2
+	CSW-02(config-if)# standby 40 ip 10.1.40.254
+	CSW-02(config-if)# standby 40 priority 105
+	CSW-02(config-if)# standby 40 preempt
+	CSW-02(config-if)# standby 40 track g1/0/24
 ```
 	
 	TEST DE CONNECTION :
