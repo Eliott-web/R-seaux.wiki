@@ -127,7 +127,6 @@ TEST DE CONNECTION :
 	CSW-02(config-if)# ip add 10.1.0.252 255.255.255.248
 	CSW-02(config-if)# no shutdown
 	CSW-02(config-if)# exit
-	CSW-02(config)# ip routing
 	CSW-02(config-if)# int range g1/0/1-2
 	CSW-02(config-if-range)# switchport mode trunk
 	CSW-02(config-if-range)# int g1/0/9
