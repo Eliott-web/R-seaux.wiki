@@ -117,6 +117,8 @@ TEST DE CONNECTION :
 	Switch# conf t
 	CSW-02(config)# hostname CSW-02
 	CSW-02(config)# ip domain-name formation.lab
+	CSW-02(config)# ip routing
+	CSW-02(config)# vtp domain formation
 	CSW-02(config)# vtp version 2
 	CSW-02(config)# vtp password cisco
 	CSW-02(config)# vtp mode client
@@ -148,6 +150,7 @@ TEST DE CONNECTION :
 	CSW-02(config)# int vlan 10
 	CSW-02(config-if)# ip add 10.1.10.152 255.255.255.0
 	CSW-02(config-if)# ip helper-address 10.1.20.11
+	CSW-02(config-if)# standby version 2
 	CSW-02(config-if)# standby 10 ip 10.1.10.254
 	CSW-02(config-if)# standby 10 priority 100
 	CSW-02(config-if)# exit
