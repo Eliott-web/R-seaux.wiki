@@ -365,3 +365,17 @@
 	
 	TEST DE CONNECTION :
 		ping 1.1.1.1
+
+## SRV-01 :
+
+### DHCP :
+```js
+     Pool Name : PRINTER
+     Default Gateway : 10.1.30.254
+     DNS Server : 10.1.20.11
+     Start IP Address : 10.1.30.51
+     Subnet Mask : 255.255.255.0
+     Max User : 49
+     TFTP Server : 0.0.0.0
+     WLC Address : 0.0.0.0
+```
