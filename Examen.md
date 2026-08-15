@@ -274,8 +274,8 @@
 	
 ## SW-02 :
 ```js
-     SW-02> enable
-     SW-02# configure terminal
+     Switch> enable
+     Switch# configure terminal
      SW-02(config)# hostname SW-02
      SW-02(config)# ip domain-name formation.lab
 
