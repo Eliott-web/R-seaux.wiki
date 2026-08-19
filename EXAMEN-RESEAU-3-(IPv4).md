@@ -1,5 +1,3 @@
-# EXAMEN RESEAU 3 :
-
 ## RT-01 :
 ```js
      Router> enable
